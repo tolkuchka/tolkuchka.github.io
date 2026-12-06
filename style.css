@@ -71,6 +71,7 @@ section.block h2 { font-size: 26px; margin: 0 0 16px; }
 
 footer { margin-top: 48px; padding: 24px 0 40px; border-top: 1px solid var(--line); color: var(--muted); font-size: 15px; }
 footer .wrap { display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between; }
+footer .owner { flex-basis: 100%; margin: 0; }
 
 /* текст политики */
 .doc { background: var(--card); border: 1px solid var(--line); border-radius: 20px; padding: 24px 20px; margin: 8px 0 0; }
